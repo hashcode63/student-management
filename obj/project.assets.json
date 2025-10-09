@@ -14,11 +14,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\student management\\student management.csproj",
-      "projectName": "student management",
-      "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\student management\\student management.csproj",
+      "projectUniqueName": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\studentmanagement\\studentmanagement.csproj",
+      "projectName": "studentmanagement",
+      "projectPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\studentmanagement\\studentmanagement.csproj",
       "packagesPath": "C:\\Users\\Admin\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\student management\\obj\\",
+      "outputPath": "C:\\Users\\Admin\\OneDrive\\Desktop\\learning c#\\studentmanagement\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -1,0 +1,15 @@
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\bin\Debug\net9.0\studentmanagement.exe
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\bin\Debug\net9.0\studentmanagement.deps.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\bin\Debug\net9.0\studentmanagement.runtimeconfig.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\bin\Debug\net9.0\studentmanagement.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\bin\Debug\net9.0\studentmanagement.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.AssemblyInfoInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.AssemblyInfo.cs
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.csproj.CoreCompileInputs.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.sourcelink.json
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\refint\studentmanagement.dll
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.pdb
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\studentmanagement.genruntimeconfig.cache
+C:\Users\Admin\OneDrive\Desktop\learning c#\studentmanagement\obj\Debug\net9.0\ref\studentmanagement.dll
