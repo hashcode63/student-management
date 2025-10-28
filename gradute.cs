@@ -2,7 +2,7 @@ namespace StudentManagementSystem
 {
     public class GraduateStudent : Student
     {
-        public string ThesisTitle { get; set; }
+        public string? ThesisTitle { get; set; }
 
         public override void DisplayDetails()
         {

@@ -1,27 +1,26 @@
-
 namespace StudentManagementSystem
 {
     public class StudentManager
     {
-         List<Student> students = new List<Student>();
+        public List<Student> Students { get; set; } = new List<Student>();
 
-        public void AddStudent(Student student) => students.Add(student);
+        public void AddStudent(Student student) => Students.Add(student);
 
         public void ViewStudents()
         {
-            if (students.Count == 0)
+            if (Students.Count == 0)
             {
                 Console.WriteLine("No students found.");
                 return;
             }
 
-            foreach (var student in students)
+            foreach (var student in Students)
                 student.DisplayDetails(); // Polymorphism
         }
 
-        public Student SearchStudent(int id)
+        public Student? SearchStudent(int id)
         {
-            return students.Find(s => s.Id == id);
+            return Students.Find(s => s.Id == id);
         }
 
         public bool RemoveStudent(int id)
@@ -29,10 +28,11 @@ namespace StudentManagementSystem
             var student = SearchStudent(id);
             if (student != null)
             {
-                students.Remove(student);
+                Students.Remove(student);
                 return true;
             }
             return false;
         }
     }
 }
+
